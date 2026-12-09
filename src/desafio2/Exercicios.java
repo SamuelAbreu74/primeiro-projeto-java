@@ -1,6 +1,6 @@
 package desafio2;
 
-public class Casting {
+public class Exercicios {
     public static void main(String[] args) {
 
         // CASTING DE DOUBLE PARA INT
