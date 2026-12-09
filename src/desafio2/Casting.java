@@ -33,5 +33,23 @@ public class Casting {
         double valorReaisConvertido = valorEmDolares * 4.94;
 
         System.out.println(String.format("$%.2f é equivalente a R$%.2f", valorEmDolares, valorReaisConvertido));
+
+        // CALCULAR DESCONTO
+        double precoOriginal = 174.2;
+        int desconto = 50;
+        double percentualDesconto = (double) desconto / 100;
+        double valorDescontado = precoOriginal * percentualDesconto;
+        double valorParaPagar = precoOriginal - valorDescontado;
+
+        System.out.println(String.format("""
+                =-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+                O valor total é de: R$%.2f"
+                Porcentagem de Desconto: %d%%
+                Valor do desconto: R$%.2f
+                Valor a pagar: R$%.2f
+                =-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+                """, precoOriginal, desconto, valorDescontado, valorParaPagar));
+
+
     }
 }
