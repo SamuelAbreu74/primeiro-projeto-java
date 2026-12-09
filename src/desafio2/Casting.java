@@ -26,5 +26,12 @@ public class Casting {
         String mensagemPagar = "O valor total a ser pago é : R$" + valorTotal;
 
         System.out.println(mensagemPagar);
+
+
+        // CONVERSÃO DE VALOR
+        double valorEmDolares = 12.7;
+        double valorReaisConvertido = valorEmDolares * 4.94;
+
+        System.out.println(String.format("$%.2f é equivalente a R$%.2f", valorEmDolares, valorReaisConvertido));
     }
 }
