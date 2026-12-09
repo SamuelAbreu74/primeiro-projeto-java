@@ -1,3 +1,5 @@
+package desafio1;
+
 public class Estudos {
     public static void main(String[] args) {
         System.out.println("JVM (Java Virtual Machine) - é a Máquina Virtual do Java responsável por executar o bytecode");

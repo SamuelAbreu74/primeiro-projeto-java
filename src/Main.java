@@ -24,6 +24,8 @@ public class Main {
         System.out.println(sinopse);
 
         int classificacao;
+
+        // Casting Converte o que quem a frente para inteiro.
         classificacao = (int) (media / 2);
 
         System.out.println(classificacao);
