@@ -17,5 +17,14 @@ public class Casting {
         String mensagem = caractere + nome;
 
         System.out.println(mensagem);
+
+        // CALCULANDO DIFERENTES TIPOS
+        double precoProduto = 74.7;
+        int quantidade = 2;
+        double valorTotal = precoProduto * quantidade;
+
+        String mensagemPagar = "O valor total a ser pago é : R$" + valorTotal;
+
+        System.out.println(mensagemPagar);
     }
 }
