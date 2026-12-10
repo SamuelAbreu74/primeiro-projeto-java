@@ -1,4 +1,4 @@
-package pratica1;
+package pratica;
 
 public class ConversorDeTemperatura {
     public static void main(String[] args) {
